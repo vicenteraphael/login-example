@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %} Homepage {% endblock %}
+
+{% block extra_css %}
+    <style>
+        .container {
+            justify-self: center;
+            align-items: center;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        <h1>Olá, {{ usuario.nome }}!</h1>
+
+        <p>Seja bem-vindo ao nosso site!</p>
+        <button><a href="{{ url_for('logout') }}">Logout</a></button>
+        <button><a href="{{ url_for('remover_conta') }}">Remover conta</a></button>
+    </div>
+{% endblock %}

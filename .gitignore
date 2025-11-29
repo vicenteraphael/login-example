@@ -1,0 +1,15 @@
+venv/
+.venv/
+venv
+.venv
+
+__pycache__/
+__pycache__
+
+.vscode/
+vscode/
+vscode
+.vscode
+
+instance/
+instance
